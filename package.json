@@ -1,0 +1,11 @@
+{
+  "name": "ctvrtecka-portfolio",
+  "private": true,
+  "description": "Portfolio a brand Matěje Čtvrtečky. Web je statický, Node je potřeba jen pro export brand podkladů.",
+  "scripts": {
+    "export": "node tools/export.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.50.0"
+  }
+}
