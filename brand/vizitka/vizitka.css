@@ -1,0 +1,99 @@
+/* Vizitka čtvrtečka. — 90 × 50 mm, spadávka 2 mm (94 × 54 mm).
+   Všechny rozměry jsou v násobcích --mm, takže stejné HTML slouží pro tisk (1mm) i pro náhled na webu. */
+.vk {
+  --mm: var(--vk-mm, 1mm);
+  position: relative;
+  width: calc(94 * var(--mm));
+  height: calc(54 * var(--mm));
+  overflow: hidden;
+  background: #060609;
+  color: #f3f3f6;
+  font-family: "Geist", system-ui, sans-serif;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+.vk * { box-sizing: border-box; }
+.vk__glow {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(calc(60 * var(--mm)) calc(40 * var(--mm)) at 88% 8%, rgba(130, 120, 255, 0.22), transparent 70%),
+    radial-gradient(calc(50 * var(--mm)) calc(30 * var(--mm)) at 0% 100%, rgba(255, 150, 210, 0.1), transparent 70%);
+}
+.vk__logo {
+  position: absolute;
+  left: calc(9 * var(--mm));
+  top: calc(18.5 * var(--mm));
+  width: calc(56 * var(--mm));
+  height: auto;
+}
+.vk__foot {
+  position: absolute;
+  left: calc(9 * var(--mm));
+  right: calc(9 * var(--mm));
+  bottom: calc(8 * var(--mm));
+  display: flex;
+  justify-content: space-between;
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: calc(2 * var(--mm));
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #9b9ba9;
+}
+.vk__name {
+  position: absolute;
+  left: calc(9 * var(--mm));
+  top: calc(9 * var(--mm));
+  margin: 0;
+  font-size: calc(4.6 * var(--mm));
+  font-weight: 500;
+  letter-spacing: -0.035em;
+  line-height: 1.05;
+}
+.vk__role {
+  display: block;
+  margin-top: calc(1.6 * var(--mm));
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: calc(2 * var(--mm));
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #9b9ba9;
+}
+.vk__contact {
+  position: absolute;
+  left: calc(9 * var(--mm));
+  bottom: calc(8 * var(--mm));
+  margin: 0;
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: calc(2.25 * var(--mm));
+  line-height: 1.6;
+  letter-spacing: 0.01em;
+}
+/* velká tečka, která přetéká přes pravý horní roh */
+.vk__orb {
+  position: absolute;
+  width: calc(38 * var(--mm));
+  height: calc(38 * var(--mm));
+  right: calc(-9 * var(--mm));
+  top: calc(-8 * var(--mm));
+  border-radius: 50%;
+}
+
+/* náhled na obrazovce: holo fólie */
+.mode-screen .vk__orb {
+  background:
+    radial-gradient(circle at 34% 70%, rgba(255, 255, 255, 0.9) 0 4%, rgba(255, 255, 255, 0.2) 16%, transparent 34%),
+    linear-gradient(180deg, rgba(255,255,255,.55) 0%, rgba(255,255,255,0) 40%, rgba(11,11,18,.55) 52%, rgba(11,11,18,.15) 60%, rgba(255,255,255,.3) 85%),
+    radial-gradient(circle at 42% 60%, transparent 55%, rgba(6, 6, 9, 0.5) 100%),
+    conic-gradient(from calc(200deg + var(--ry, 0deg) * 8) at 45% 55%, #ff9fd6, #ffd590, #d2ffa3, #8ff3ff, #a3adff, #e8a3ff, #ff9fd6);
+}
+/* tisk: tečka i koule jsou šedé, fólie se dá přes ně */
+.mode-print .vk__orb { background: #8b8e9b; }
+/* maska fólie: černá = fólie, vše ostatní bílé/skryté */
+.mode-foil .vk { background: #fff; }
+.mode-foil .vk__glow,
+.mode-foil .vk__foot,
+.mode-foil .vk__name,
+.mode-foil .vk__contact { visibility: hidden; }
+.mode-foil .vk__orb { background: #000; }

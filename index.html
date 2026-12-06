@@ -1,502 +1,312 @@
 <!DOCTYPE html>
-<html lang="zxx">
-
+<html lang="cs" class="no-js">
 <head>
-
-    <!-- Metas -->
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-    <meta name="keywords" content="Matěj Čtvrtečka Portfolio Grafický Design Web Development Vizuální identita">
-    <meta name="description" content="Matěj Čtvrtečka - Portfolio">
-    <meta name="author" content="Matěj Čtvrtečka">
-
-    <!-- Title  -->
-    <title>Matěj Čtvrtečka</title>
-
-    <!-- Favicon -->
-    <link rel="shortcut icon" href="./assets/imgs/favicon.ico">
-
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900&display=swap"
-        rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100;200;300;400;500;600;700;800&display=swap"
-        rel="stylesheet">
-    <link
-        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600;1,700;1,800&display=swap"
-        rel="stylesheet">
-
-    <!-- Plugins -->
-    <link rel="stylesheet" href="./assets/css/plugins.css">
-
-    <!-- Core Style Css -->
-    <link rel="stylesheet" href="./assets/css/style.css">
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Matěj Čtvrtečka, grafický design a weby</title>
+  <meta name="description" content="Portfolio Matěje Čtvrtečky. Loga, vizuální identity, tiskoviny a weby: Hmyz Paradise, Splash Akademie, plakáty a další práce.">
+  <meta name="author" content="Matěj Čtvrtečka">
+  <meta name="theme-color" content="#060609">
+  <link rel="canonical" href="https://ctvrtecka.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Matěj Čtvrtečka, grafický design a weby">
+  <meta property="og:description" content="Loga, vizuální identity, tiskoviny a weby.">
+  <meta property="og:url" content="https://ctvrtecka.com/">
+  <meta property="og:image" content="https://ctvrtecka.com/brand/files/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="static/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="brand/files/avatar-180.png">
+  <link rel="preload" href="static/fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="static/fonts/geist-latin-ext-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="static/css/site.css">
+  <script type="module" src="static/js/main.js"></script>
 </head>
+<body>
+  <a class="skip" href="#obsah">Přeskočit na obsah</a>
 
-<body class="home-main-crev main-bg" >
-
-
-
-    <!-- ==================== Start Loading ==================== -->
-
-    <div class="loader-wrap">
-        <svg viewBox="0 0 1000 1000" preserveAspectRatio="none">
-            <path id="svg" d="M0,1005S175,995,500,995s500,5,500,5V0H0Z"></path>
-        </svg>
-
-        <div class="loader-wrap-heading">
-            <div class="load-text">
-                <span>N</span>
-                <span>a</span>
-                <span>č</span>
-                <span>í</span>
-                <span>t</span>
-                <span>á</span>
-                <span>n</span>
-                <span>í</span>
-            </div>
-        </div>
+  <header class="nav">
+    <div class="wrap">
+      <a class="logo" href="./" aria-label="čtvrtečka, úvod">čtvrtečka<span class="dot" aria-hidden="true"></span></a>
+      <nav class="nav__links" id="menu" aria-label="Hlavní">
+        <a href="#prace">Práce</a>
+        <a href="#sluzby">Služby</a>
+        <a href="#o-mne">O mně</a>
+        <a href="brand/">Brand</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+      <a class="btn btn--holo nav__cta" href="mailto:matejctvrtecka@gmail.com">Napište mi</a>
+      <button class="nav__menu" type="button" aria-controls="menu" aria-expanded="false"><i></i> Menu</button>
     </div>
+  </header>
 
-    <!-- ==================== End Loading ==================== -->
+  <main id="obsah">
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div class="hero__top">
+          <p class="label">[ grafický design a weby ]</p>
+          <p class="label">Logo · Identita · Tisk · Web</p>
+        </div>
+        <h1 class="hero__title" id="hero-title">
+          <span class="serif">Matěj</span>
+          <span class="hero__name">Čtvrtečka<span class="hero__dot" aria-hidden="true"><span class="dot"></span><canvas data-chrome-drop></canvas></span></span>
+        </h1>
+        <div class="hero__bottom">
+          <p class="lead">Navrhuju loga, vizuální identity, tiskoviny a weby. Od první skici po data pro tiskárnu nebo spuštěný e-shop.</p>
+          <div class="hero__actions">
+            <a class="btn btn--light" href="#prace">Moje práce
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="1.5"/></svg>
+            </a>
+            <a class="btn btn--glass" href="#kontakt">Kontakt</a>
+          </div>
+        </div>
+      </div>
+    </section>
 
+    <!-- ============ STATEMENT ============ -->
+    <section class="section statement" aria-label="Čím se zabývám">
+      <div class="wrap">
+        <p data-words>Spojuju grafický design s vývojem webů. Navrhnu logo, připravím tiskoviny a postavím web, takže celá značka <span class="serif">vypadá jednotně</span> na sáčku, plakátu i v e-shopu.</p>
+      </div>
+    </section>
 
-    <div class="cursor"></div>
+    <!-- ============ PRÁCE ============ -->
+    <section class="section" id="prace" aria-labelledby="prace-title" style="padding-top:0">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="label">[ 01 ] Vybrané práce</p>
+          <div class="sec-head__row">
+            <h2 class="h-xl" id="prace-title">Práce<span class="count">(08)</span></h2>
+            <p class="lead" style="max-width:24em">Dvě kompletní značky a výběr plakátů, log a fotomontáží z let 2020 až 2023.</p>
+          </div>
+        </div>
 
+        <div class="works">
+          <article class="work work--wide reveal">
+            <a class="work__link" href="prace/hmyz-paradise.html">
+              <div class="work__media" data-holo="5">
+                <span class="work__tag">Případová studie</span>
+                <img src="static/img/work/hmyz-devices.webp" srcset="static/img/work/hmyz-devices-s.webp 900w, static/img/work/hmyz-devices.webp 1800w" sizes="(max-width: 900px) 100vw, 58vw" width="1800" height="1237" alt="E-shop Hmyz Paradise na notebooku, tabletu a telefonu" loading="lazy">
+                <span class="work__arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="1.5"/></svg></span>
+              </div>
+              <div class="work__meta">
+                <h3 class="work__title">Hmyz Paradise</h3>
+                <span class="work__year">2022</span>
+                <p class="work__cat">Identita, obaly a e-shop</p>
+              </div>
+            </a>
+          </article>
 
-    <!-- ==================== Start progress-scroll-button ==================== -->
+          <article class="work work--narrow reveal">
+            <a class="work__link" href="prace/splash-akademie.html">
+              <div class="work__media" data-holo="5">
+                <span class="work__tag">Případová studie</span>
+                <img src="static/img/work/splash-tiskoviny.webp" srcset="static/img/work/splash-tiskoviny-s.webp 900w, static/img/work/splash-tiskoviny.webp 1800w" sizes="(max-width: 900px) 100vw, 42vw" width="1800" height="1237" alt="Tiskoviny Splash Akademie: vizitky, obálky, zápisník a hrnek" loading="lazy">
+                <span class="work__arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="1.5"/></svg></span>
+              </div>
+              <div class="work__meta">
+                <h3 class="work__title">Splash Akademie</h3>
+                <span class="work__year">2023</span>
+                <p class="work__cat">Identita a web, maturitní práce</p>
+              </div>
+            </a>
+          </article>
 
-    <div class="progress-wrap cursor-pointer">
-        <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
-            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" />
-        </svg>
+          <article class="work work--third reveal">
+            <a class="work__link" href="static/img/work/spojecup-plakat.webp" data-lightbox="static/img/work/spojecup-plakat.webp" data-title="Spoje Cup" data-cat="Plakát, 2022" data-alt="Plakát turnaje Spoje Cup v League of Legends">
+              <div class="work__media" data-holo="7">
+                <img src="static/img/work/spojecup-s.webp" width="900" height="619" alt="Plakát turnaje Spoje Cup v League of Legends" loading="lazy">
+              </div>
+              <div class="work__meta">
+                <h3 class="work__title">Spoje Cup</h3>
+                <span class="work__year">2022</span>
+                <p class="work__cat">Plakát k turnaji v League of Legends</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="work work--third reveal">
+            <a class="work__link" href="static/img/work/ples-plakat.webp" data-lightbox="static/img/work/ples-plakat.webp" data-title="Maturitní ples" data-cat="Plakát, 2022" data-alt="Plakát maturitního plesu s tančícím párem v červeném kruhu">
+              <div class="work__media" data-holo="7">
+                <img src="static/img/work/ples-s.webp" width="900" height="619" alt="Plakát maturitního plesu ve výloze" loading="lazy">
+              </div>
+              <div class="work__meta">
+                <h3 class="work__title">Maturitní ples</h3>
+                <span class="work__year">2022</span>
+                <p class="work__cat">Plakát</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="work work--third reveal">
+            <a class="work__link" href="static/img/work/kmochuv-plakat.webp" data-lightbox="static/img/work/kmochuv-plakat.webp" data-title="Otevření Kmochova ostrova" data-cat="Plakát a banner, 2022" data-alt="Plakát ke slavnostnímu otevření Kmochova ostrova">
+              <div class="work__media" data-holo="7">
+                <img src="static/img/work/kmochuv-banner-s.webp" width="900" height="619" alt="Banner ke slavnostnímu otevření Kmochova ostrova" loading="lazy">
+              </div>
+              <div class="work__meta">
+                <h3 class="work__title">Kmochův ostrov</h3>
+                <span class="work__year">2022</span>
+                <p class="work__cat">Plakát a banner k otevření ostrova</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="work work--narrow reveal">
+            <a class="work__link" href="static/img/work/fotomontaz.webp" data-lightbox="static/img/work/fotomontaz.webp" data-title="Fotomontáž" data-cat="Photoshop, 2021" data-alt="Fotomontáž: postava pod obrovským měsícem a kometou">
+              <div class="work__media" data-holo="5">
+                <img src="static/img/work/fotomontaz-billboard-s.webp" width="900" height="619" alt="Fotomontáž s měsícem a kometou na billboardu" loading="lazy">
+              </div>
+              <div class="work__meta">
+                <h3 class="work__title">Fotomontáž</h3>
+                <span class="work__year">2021</span>
+                <p class="work__cat">Photoshop</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="work work--s3 reveal">
+            <a class="work__link" href="static/img/work/esport-casopis.webp" data-lightbox="static/img/work/esport-casopis.webp" data-title="E-sport" data-cat="Přebal časopisu, 2021" data-alt="Přebal e-sportového časopisu s hráčem v bundě">
+              <div class="work__media" data-holo="7" style="aspect-ratio: 3/4">
+                <img src="static/img/work/esport-casopis-s.webp" width="507" height="900" alt="Přebal e-sportového časopisu" loading="lazy">
+              </div>
+              <div class="work__meta">
+                <h3 class="work__title">E-sport</h3>
+                <span class="work__year">2021</span>
+                <p class="work__cat">Přebal časopisu</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="work work--s4 reveal">
+            <a class="work__link" href="static/img/work/evoken-logo.webp" data-lightbox="static/img/work/evoken-logo.webp" data-title="eVoken" data-cat="Logo týmu, 2020" data-alt="Logo týmu eVoken: modrá vlčí hlava">
+              <div class="work__media" data-holo="7" style="aspect-ratio: 1/1">
+                <img src="static/img/work/evoken-placky-s.webp" width="900" height="676" alt="Placky s logem týmu eVoken" loading="lazy">
+              </div>
+              <div class="work__meta">
+                <h3 class="work__title">eVoken</h3>
+                <span class="work__year">2020</span>
+                <p class="work__cat">Logo týmu</p>
+              </div>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SLUŽBY ============ -->
+    <section class="section" id="sluzby" aria-labelledby="sluzby-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="label">[ 02 ] Co dělám</p>
+          <h2 class="h-xl" id="sluzby-title">Služby</h2>
+        </div>
+        <div class="services">
+          <div class="svc">
+            <div class="svc__item reveal">
+              <span class="svc__num">01</span>
+              <h3>Logo a vizuální identita</h3>
+              <p>Logo, barvy, písmo a pravidla, jak je používat. Pro Splash Akademii jsem k identitě připravil i grafický manuál.</p>
+            </div>
+            <div class="svc__item reveal">
+              <span class="svc__num">02</span>
+              <h3>Tiskoviny</h3>
+              <p>Plakáty, vizitky, roll-upy, bannery, obaly a etikety, včetně tiskových dat.</p>
+            </div>
+            <div class="svc__item reveal">
+              <span class="svc__num">03</span>
+              <h3>Weby a e-shopy</h3>
+              <p>Navrhnu web a nakóduju ho v HTML a CSS. E-shopy stavím na Shoptetu.</p>
+            </div>
+          </div>
+          <figure class="glass-card reveal" style="margin:0">
+            <div class="glass-card__frame">
+              <div data-glass-type aria-label="Slova Logo, Tisk a Web a věta od skici po tisk procházejí skleněnou čočkou, která je zvětšuje a na okraji rozkládá do barev."></div>
+            </div>
+            <figcaption class="glass-card__cap label"><span>Od skici po tisk</span><span>Najeďte myší</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NÁSTROJE ============ -->
+    <section class="section--tight" aria-label="Nástroje">
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span><b class="chrome-text">Photoshop</b><i class="dot"></i><b class="chrome-text">Illustrator</b><i class="dot"></i><b class="chrome-text">HTML &amp; CSS</b><i class="dot"></i><b class="chrome-text">Shoptet</b><i class="dot"></i></span>
+          <span><b class="chrome-text">Photoshop</b><i class="dot"></i><b class="chrome-text">Illustrator</b><i class="dot"></i><b class="chrome-text">HTML &amp; CSS</b><i class="dot"></i><b class="chrome-text">Shoptet</b><i class="dot"></i></span>
+        </div>
+      </div>
+      <p class="sr-only">Pracuju v programech Photoshop a Illustrator, weby píšu v HTML a CSS, e-shopy stavím na Shoptetu.</p>
+    </section>
+
+    <!-- ============ O MNĚ ============ -->
+    <section class="section" id="o-mne" aria-labelledby="o-mne-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="label">[ 03 ] O mně</p>
+          <h2 class="h-xl" id="o-mne-title">Ahoj, jsem <span class="serif">Matěj</span></h2>
+        </div>
+        <div class="about">
+          <div class="idcard reveal" data-holo="14" data-holo-idle>
+            <div class="idcard__top">
+              <span class="label">Grafik a webdesigner</span>
+              <span class="label">CZ</span>
+            </div>
+            <div class="idcard__mark" aria-hidden="true">č<span class="dot"></span></div>
+            <div class="idcard__bottom">
+              <span class="idcard__name">Matěj<br>Čtvrtečka</span>
+              <span class="label">ctvrtecka.com</span>
+            </div>
+          </div>
+          <div class="about__text reveal">
+            <p><strong>Grafice se věnuju od střední školy.</strong> Dělal jsem plakáty pro školní ples a turnaj v League of Legends, logo pro tým eVoken a jako maturitní práci identitu a web pro Splash Akademii.</p>
+            <p>Pro Hmyz Paradise, mladou českou firmu, která prodává jedlý hmyz, jsem navrhl celou značku: logo, sáčky, roll-up, vizitky i e-shop.</p>
+            <p>Do projektů jdu naplno a snažím se ze sebe dostat maximum.</p>
+            <dl class="about__facts">
+              <div><dt>Grafika</dt><dd>Photoshop, Illustrator</dd></div>
+              <div><dt>Web</dt><dd>HTML, CSS, Shoptet</dd></div>
+              <div><dt>Práce</dt><dd>Od roku 2020</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ KONTAKT ============ -->
+    <section class="section" id="kontakt" aria-labelledby="kontakt-title" style="padding-top:0">
+      <div class="contact reveal">
+        <p class="label">[ 04 ] Kontakt</p>
+        <h2 class="h-lg" id="kontakt-title" style="margin-top:20px">Potřebujete <span class="serif">grafika?</span></h2>
+        <p class="lead" style="margin-top:18px">Hledám nové projekty do portfolia. Napište mi, co chystáte, a domluvíme se.</p>
+        <a class="contact__mail" href="mailto:matejctvrtecka@gmail.com">matejctvrtecka@gmail.com</a>
+        <div class="contact__row">
+          <a href="tel:+420605148982"><span>Telefon</span><strong>+420 605 148 982</strong></a>
+          <a href="https://www.linkedin.com/in/mat%C4%9Bj-%C4%8Dtvrte%C4%8Dka-88383a151/" target="_blank" rel="noopener"><span>LinkedIn</span><strong>Matěj Čtvrtečka</strong></a>
+          <a href="https://www.instagram.com/matej_ctvrtecka/" target="_blank" rel="noopener"><span>Instagram</span><strong>@matej_ctvrtecka</strong></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p class="footer__word" aria-label="čtvrtečka."><span class="chrome-text">čtvrtečka</span><span class="dot"></span></p>
+      <div class="footer__row">
+        <span>© <span data-year>2026</span> Matěj Čtvrtečka</span>
+        <nav aria-label="Patička">
+          <a href="brand/">Brand manuál</a>
+          <a href="https://www.instagram.com/matej_ctvrtecka/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.linkedin.com/in/mat%C4%9Bj-%C4%8Dtvrte%C4%8Dka-88383a151/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="#obsah">Nahoru ↑</a>
+        </nav>
+      </div>
     </div>
+  </footer>
 
-    <!-- ==================== End progress-scroll-button ==================== -->
-
-
-    <div id="smooth-wrapper">
-
-
-        <!-- ==================== Start Navbar ==================== -->
-        <div id="navi" class="topnav">
-            <div class="container">
-                <div class="menu-icon cursor-pointer">
-                    <span class="icon">
-                        <i></i>
-                        <i></i>
-                    </span>
-                    <span class="text"><span class="word">Menu</span></span>
-                </div>
-            </div>
-        </div>
-    
-        <div class="hamenu">
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-2">
-                        <div class="menu-text">
-                            <div class="text">
-                                <h2>Menu</h2>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-7">
-                        <div class="menu-links">
-                            <ul class="main-menu rest">
-                                <li>
-                                    <div class="o-hidden">
-                                        <div class="link cursor-pointer dmenu"><a href="index.html">Home</a></span></div>
-                                    </div>
-                                </li>
-                                <li>
-                                    <div class="o-hidden">
-                                        <div class="link cursor-pointer dmenu"><a href="Portfolio.html">Portfolio</a></span></div>
-                                    </div>
-                                </li>
-                                <li>
-                                    <div class="o-hidden">
-                                        <div class="link cursor-pointer dmenu"><span class="fill-text" data-text="Projekty">Projekty</span> <i></i>
-                                        </div>
-                                    </div>
-                                    <div class="sub-menu">
-                                        <ul>
-                                            <li>
-                                                <a href="Hmyz Paradise.html" class="sub-link">Hmyz Paradise</a>
-                                            </li>
-                                            <li>
-                                                <a href="Splash Akademie.html" class="sub-link">Splash Akademie</a>
-                                            </li>
-                                        </ul>
-                                    </div>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="col-lg-3 d-flex align-items-end">
-                        <div class="cont-info full-width">
-                            <div class="item">
-                                <h5 class="mb-15">Kontakt</h5>
-                                <p class="underline main-color mt-5 mb-5"><a href="#0">605 148 982</a></p>
-                                <p><a href="#0">matejctvrtecka@gmail.com</a></p>
-                            </div>
-                            <ul class="rest social-text d-flex mt-50 fz-13">
-                                <li class="mr-20">
-                                    <a href="https://www.linkedin.com/in/mat%C4%9Bj-%C4%8Dtvrte%C4%8Dka-88383a151/" target="_blank" class="hover-this"><span class="hover-anim">LinkedIn</span></a>
-                                </li>
-                                <li>
-                                    <a href="https://www.instagram.com/matej_ctvrtecka/" target="_blank" class="hover-this"><span class="hover-anim">Instagram</span></a>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <!-- ==================== End Navbar ==================== -->
-
-        <div id="smooth-content">
-
-
-            <div class="main-box main-bg ontop">
-
-
-                <!-- ==================== Start Slider ==================== -->
-
-                <header class="header-freelancer full-height bord-thin-bottom valign position-re" data-overlay-dark="5"
-                    data-scroll-index="0">
-                    <div class="container">
-                        <div class="row">
-                            <div class="col-lg-7">
-                                <div class="caption">
-                                    <h6 class="fw-400 mb-15">Matěj Čtvrtečka</h6>
-                                    <h1 class="fz-60">Kreativní Grafický Design a Web Development</h1>
-                                    <div class="row mt-50">
-                                        <div class="col-lg-3 cal-act order2">
-                                            <a href="Portfolio.html"
-                                                class="butn-circle d-flex align-items-center text-center">
-                                                <div class="full-width">
-                                                    <span><svg width="18" height="18" viewBox="0 0 18 18" fill="none"
-                                                            xmlns="http://www.w3.org/2000/svg">
-                                                            <path
-                                                                d="M13.922 4.5V11.8125C13.922 11.9244 13.8776 12.0317 13.7985 12.1108C13.7193 12.1899 13.612 12.2344 13.5002 12.2344C13.3883 12.2344 13.281 12.1899 13.2018 12.1108C13.1227 12.0317 13.0783 11.9244 13.0783 11.8125V5.51953L4.79547 13.7953C4.71715 13.8736 4.61092 13.9176 4.50015 13.9176C4.38939 13.9176 4.28316 13.8736 4.20484 13.7953C4.12652 13.717 4.08252 13.6108 4.08252 13.5C4.08252 13.3892 4.12652 13.283 4.20484 13.2047L12.4806 4.92188H6.18765C6.07577 4.92188 5.96846 4.87743 5.88934 4.79831C5.81023 4.71919 5.76578 4.61189 5.76578 4.5C5.76578 4.38811 5.81023 4.28081 5.88934 4.20169C5.96846 4.12257 6.07577 4.07813 6.18765 4.07812H13.5002C13.612 4.07813 13.7193 4.12257 13.7985 4.20169C13.8776 4.28081 13.922 4.38811 13.922 4.5Z"
-                                                                fill="currentColor"></path>
-                                                        </svg></span>
-                                                    <span class="full-width">Portfolio</span>
-                                                </div>
-                                                <img src="assets/imgs/svg-assets/circle-star.svg" alt=""
-                                                    class="circle-star">
-                                            </a>
-                                        </div>
-                                        <div class="col-lg-8 offset-lg-1 valign order1 md-mb50">
-                                            <p class="fz-16">Spojuji grafický design a vývoj webů, abych vytvořil stránky, které jsou vizuálně poutavé a funkční. Věřím, že estetika a efektivita jdou ruku v ruce. </p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="bg-img" data-background="assets/imgs/freelancer/h2.png"></div>
-                    <div class="bg-pattern" data-background="assets/imgs/patterns/graph.png"></div>
-                </header>
-
-
-                <!-- ==================== End Slider ==================== -->
-
-                
-                <main class="position-re">
-
-                    <!-- ==================== Start Services ==================== -->
-                    <div class="block-pattern">
-                        <div class="bg-pattern bg-img" data-background="assets/imgs/patterns/bg-lines-1.svg" style="background-image: url(&quot;assets/imgs/patterns/bg-lines-1.svg&quot;);"></div>
-                        <section class="serv-box section-padding pb-0">
-                            <div class="container">
-                                <div class="sec-lg-head mb-30">
-                                    <div class="row">
-                                        <div class="col-lg-8">
-                                            <div class="position-re">
-                                                <h6 class="dot-titl-non mb-30 mt-50 wow fadeIn">Co dokážu</h6>
-                                                <h2 class="d-rotate wow">
-                                                    <span class="rotate-text">Moje Zaměření</span>
-                                                </h2>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="row">
-                                    <div class="col-lg-4">
-                                        <div class="serv-item lg-pad md-mb50 radius-5 wow fadeIn" data-wow-delay=".5s">
-                                            <div class="icon-img-50 mb-40">
-                                                <img src="assets/imgs/serv-icons/0.png" alt="">
-                                            </div>
-                                            <h6 class="mb-15">Grafický design</h6>
-                                            <p class="fz-14">V oblasti grafického designu se snažím vytvářet věci, které vás nadchnou. Zaměřuji se na rozmanité tiskoviny, moderní loga a vizuální identity.
-                                                <br>
-                                            </p>
-                                        </div>
-                                    </div>
-                                    <div class="col-lg-4">
-                                        <div class="serv-item lg-pad md-mb50 radius-5 wow fadeIn" data-wow-delay=".8s">
-                                            <div class="icon-img-50 mb-40">
-                                                <img src="assets/imgs/serv-icons/1.png" alt="">
-                                            </div>
-                                            <h6 class="mb-15">Web Development</h6>
-                                            <p class="fz-14">Tvořím moderní a responzivní webové stránky, které nejen vypadají skvěle, ale také poskytují pohodlný a intuitivní uživatelský zážitek.</p>
-                                        </div>
-                                    </div>
-                                    <div class="col-lg-4">
-                                        <div class="serv-item lg-pad radius-5 wow fadeIn" data-wow-delay="1.2s">
-                                            <div class="icon-img-50 mb-40">
-                                                <img src="assets/imgs/serv-icons/2.png" alt="">
-                                            </div>
-
-                                            <h6 class="mb-15">Vizuální identita</h6>
-                                            <p class="fz-14">Vizuální identita je klíčem k rozpoznatelnosti a úspěchu značky. Pomáhám klientům definovat a rozvinout svůj jedinečný vizuální styl, který vytvoří lovebrand.</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </section>
-                    </div>
-                    <!-- ==================== End Services ==================== -->
-
-
-
-                <!-- ==================== Start section ==================== -->
-
-                <section class="works thecontainer">
-
-                    <div class="panel mt-30">
-                        <div class="item">
-                            <div class="img">
-                                <img src="assets/imgs/portfolio/4/01.jpg" alt="">
-                            </div>
-                            <div class="cont d-flex align-items-end">
-                                <div>
-                                    <span>Vizuální identita & E-Shop</span>
-                                    <h5>Hmyz Paradise</h5>
-                                </div>
-                                <div class="ml-auto">
-                                    <h6>2022</h6>
-                                </div>
-                            </div>
-                            <a href="Portfolio.html" class="link-overlay"></a>
-                        </div>
-                    </div>
-
-                    <div class="panel mt-30">
-                        <div class="item">
-                            <div class="img">
-                                <img src="assets/imgs/portfolio/4/02.jpg" alt="">
-                            </div>
-                            <div class="cont d-flex align-items-end">
-                                <div>
-                                    <span>Maturitní práce</span>
-                                    <h5>Splash Akademie</h5>
-                                </div>
-                                <div class="ml-auto">
-                                    <h6>2023</h6>
-                                </div>
-                            </div>
-                            <a href="Portfolio.html" class="link-overlay"></a>
-                        </div>
-                    </div>
-
-                    <div class="panel mt-30">
-                        <div class="item">
-                            <div class="img">
-                                <img src="assets/imgs/portfolio/4/03.jpg" alt="">
-                            </div>
-                            <div class="cont d-flex align-items-end">
-                                <div>
-                                    <span>Plakát</span>
-                                    <h5>Maturitní ples</h5>
-                                </div>
-                                <div class="ml-auto">
-                                    <h6>2022</h6>
-                                </div>
-                            </div>
-                            <a href="Portfolio.html" class="link-overlay"></a>
-                        </div>
-                    </div>
-
-                    <div class="panel mt-30">
-                        <div class="item">
-                            <div class="img">
-                                <img src="assets/imgs/portfolio/4/04.jpg" alt="">
-                            </div>
-                            <div class="cont d-flex align-items-end">
-                                <div>
-                                    <span>Grafický design</span>
-                                    <h5>Fotomontáže</h5>
-                                </div>
-                                <div class="ml-auto">
-                                    <h6>2021</h6>
-                                </div>
-                            </div>
-                            <a href="Portfolio.html" class="link-overlay"></a>
-                        </div>
-                    </div>
-
-                    <div class="panel mt-30">
-                        <div class="item">
-                            <div class="img">
-                                <img src="assets/imgs/portfolio/4/05.jpg" alt="">
-                            </div>
-                            <div class="cont d-flex align-items-end">
-                                <div>
-                                    <span>Vizůální identita</span>
-                                    <h5>Kmochův Kolín</h5>
-                                </div>
-                                <div class="ml-auto">
-                                    <h6>2022</h6>
-                                </div>
-                            </div>
-                            <a href="Portfolio.html" class="link-overlay"></a>
-                        </div>
-                    </div>
-
-                    <div class="panel mt-30">
-                        <div class="item">
-                            <div class="img">
-                                <img src="assets/imgs/portfolio/4/07.jpg" alt="">
-                            </div>
-                            <div class="cont d-flex align-items-end">
-                                <div>
-                                    <span>Plakát</span>
-                                    <h5>lol_soskolin</h5>
-                                </div>
-                                <div class="ml-auto">
-                                    <h6>2022</h6>
-                                </div>
-                            </div>
-                            <a href="Portfolio.html" class="link-overlay"></a>
-                        </div>
-                    </div>
-
-                </section>
-
-                <!-- ==================== End section ==================== -->
-
-
-
-                <!-- ==================== Start skills ==================== -->
-
-                <section class="skills-exp section-padding" data-scroll-index="4">
-                    <div class="container">
-                        <div class="row">
-                            <div class="col-lg-6">
-                                <div class="sec-lg-head mb-80">
-                                    <div class="position-re">
-                                        <h6 class="dot-titl-non mb-10 wow fadeIn">Skill</h6>
-                                        <h2 class="fz-50 d-rotate wow">
-                                            <span class="rotate-text">Co ovládám</span>
-                                        </h2>
-                                    </div>
-                                </div>
-                                <div class="skill-item d-flex justify-content-between md-mb50">
-                                    <div class="item text-center">
-                                        <div class="icon-img-60 m-auto">
-                                            <img src="assets/imgs/freelancer/skills/figma.png" alt="">
-                                        </div>
-                                        <span class="mt-15">Photoshop</span>
-                                    </div>
-                                    <div class="item text-center">
-                                        <div class="icon-img-60 m-auto">
-                                            <img src="assets/imgs/freelancer/skills/wordpress.png" alt="">
-                                        </div>
-                                        <span class="mt-15">Illustrator</span>
-                                    </div>
-                                    <div class="item text-center">
-                                        <div class="icon-img-60 m-auto">
-                                            <img src="assets/imgs/freelancer/skills/angular.png" alt="">
-                                        </div>
-                                        <span class="mt-15">HTML & CSS</span>
-                                    </div>
-                                    <div class="item text-center">
-                                        <div class="icon-img-60 m-auto">
-                                            <img src="assets/imgs/freelancer/skills/webflow.png" alt="">
-                                        </div>
-                                        <span class="mt-15">Shoptet</span>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-5 valign order1">
-                                <div class="text-qoute">
-                                    <h5>Během mého studia jsem pracoval na mnoha projektech a měl příležitost získat zkušenosti v oboru. Jsem člověk, který má pro své projekty velký zápal a snažím se ze sebe dostat maximum.
-
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- ==================== End skills ==================== -->
-
-
-            </div>
-
-            <!-- ==================== Start Contact ==================== -->
-
-            <section class="contact-crev section-padding" data-scroll-index="7">
-                <div class="contact-container mb-50">
-                    <div class="container">
-                        <div class="row">
-                            <div class="col-lg-5">
-                                <div class="sec-lg-head md-mb80">
-                                    <h6 class="dot-titl-non mb-30 mt-30 wow fadeIn">Kontakt</h6>
-                                    <h2 class="fz-50 d-rotate wow">
-                                        <span class="rotate-text">Potřebujete grafika?</span>
-                                    </h2>
-                                    <p class="fz-15 mt-10 mb-30 wow fadeIn">Právě hledám nové příležitosti, jak rozšířit své portfolio.</p>
-                                    <div class="phone fz-30 fw-600 mt-30 underline wow fadeIn">
-                                        <a>matejctvrtecka@gmail.com</a>
-                                    </div>
-                                    <div class="phone fz-30 fw-600 mt-30 underline wow fadeIn">
-                                        <a>+420 605 148 982</a>
-                                    </div>
-                                    <ul class="rest social-text d-flex mt-60">
-                                        <li class="mr-30">
-                                            <a href="https://www.linkedin.com/in/mat%C4%9Bj-%C4%8Dtvrte%C4%8Dka-88383a151/" class="hover-this" target="_blank"><span class="hover-anim">LinkedIn</span></a>
-                                        </li>
-                                        <li>
-                                            <a href="https://www.instagram.com/matej_ctvrtecka/" class="hover-this" target="_blank"><span
-                                                    class="hover-anim">Instagram</span></a>
-                                        </li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- ==================== End Contact ==================== -->
-
-
-            </main>
-        </div>
-    </div>
-
-
-
-
-
-    <!-- jQuery -->
-    <script src="assets/js/jquery-3.6.0.min.js"></script>
-    <script src="assets/js/jquery-migrate-3.4.0.min.js"></script>
-
-    <!-- plugins -->
-    <script src="assets/js/plugins.js"></script>
-
-    <script src="assets/js/gsap.min.js"></script>~
-    <script src="assets/js/ScrollSmoother.min.js"></script>
-    <script src="assets/js/ScrollTrigger.min.js"></script>
-    <script src="assets/js/smoother-script.js"></script>
-    <script src="assets/js/hscroll.js"></script>
-    <!-- custom scripts -->
-    <script src="assets/js/scripts.js"></script>
-
+  <dialog class="lb" aria-label="Náhled práce">
+    <button class="lb__close" type="button" aria-label="Zavřít">×</button>
+    <img alt="">
+    <p class="lb__cap"></p>
+  </dialog>
 </body>
-
 </html>
