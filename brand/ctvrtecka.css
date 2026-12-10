@@ -1,0 +1,461 @@
+/* ==================================================================
+   čtvrtečka. — grafická sada (styl webu)
+   Vzhled převzatý z návrhu „5 Živé sklo“. Všechny třídy mají prefix
+   .ct-, aby nekolidovaly s vlastním CSS webu. Rozvržení je na webu,
+   tady je jen vzhled. Vzhled skla, barvy, písma a logo neupravovat.
+   Cesty k obrázkům a písmům jsou relativní k tomuto souboru.
+================================================================== */
+
+/* ---------- písma (OFL, licence ve složce fonts/) ---------- */
+@font-face {
+  font-family: 'Montserrat Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url('fonts/montserrat-latin-ext-wght-normal.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Montserrat Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url('fonts/montserrat-latin-wght-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Onest Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url('fonts/onest-latin-ext-wght-normal.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Onest Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url('fonts/onest-latin-wght-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* ---------- tokeny ---------- */
+:root {
+  /* barvy */
+  --ct-bg: #0c0d11;
+  --ct-fg: #fafafa;
+  --ct-ink: #111214;
+  --ct-muted: rgb(250 250 250 / 0.55);
+  --ct-soft: rgb(250 250 250 / 0.8);
+  --ct-rule: rgb(250 250 250 / 0.12);
+  --ct-blue: #a9cbff;
+  --ct-violet: #c5a6ff;
+  --ct-orange: #ffb48a;
+  --ct-holo: linear-gradient(95deg, var(--ct-blue) 0%, var(--ct-violet) 38%, var(--ct-orange) 72%, #fff2e6 100%);
+
+  /* písma */
+  --ct-font: 'Montserrat Variable', system-ui, sans-serif;
+  --ct-font-logo: 'Onest Variable', system-ui, sans-serif;
+
+  /* typografická škála */
+  --ct-t-label: 0.75rem;
+  --ct-t-body: clamp(1rem, 1.25vw, 1.125rem);
+  --ct-t-lead: clamp(1.2rem, 1.7vw, 1.7rem);
+  --ct-t-title: clamp(2.1rem, 3.8vw, 4rem);
+  --ct-t-display: clamp(2.6rem, 6.2vw, 7.2rem);
+  --ct-t-hero: clamp(2.8rem, 6vw, 6.6rem);
+
+  /* rozměry a pohyb */
+  --ct-edge: clamp(20px, 5vw, 96px);
+  --ct-edge-frame: clamp(16px, 2.4vw, 40px);
+  --ct-maxw: 1440px;
+  --ct-r-sm: 22px;
+  --ct-r: 32px;
+  --ct-r-lg: 38px;
+  --ct-ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* pozadí a výplň skla */
+  --ct-bg-image: url('img/bg-sphere-desktop.webp');
+  --ct-glass-fill: url('img/glass-fill.webp');
+}
+
+/* ---------- základ stránky ---------- */
+.ct-page {
+  min-height: 100svh;
+  background: var(--ct-bg);
+  color: var(--ct-fg);
+  font-family: var(--ct-font);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+.ct-page ::selection { background: var(--ct-violet); color: var(--ct-bg); }
+.ct-page :focus-visible { outline: 2px solid var(--ct-fg); outline-offset: 3px; }
+.ct-wrap { width: 100%; max-width: var(--ct-maxw); margin: 0 auto; padding: 0 var(--ct-edge); box-sizing: border-box; }
+.ct-section { position: relative; z-index: 1; padding: clamp(110px, 18vh, 200px) 0; }
+
+/* ---------- pozadí (pevně za obsahem) ---------- */
+.ct-bg {
+  position: fixed;
+  inset: 0 0 auto 0;
+  height: 130lvh;
+  z-index: 0;
+  pointer-events: none;
+  background: var(--ct-bg) var(--ct-bg-image) center top / 100% 100% no-repeat;
+}
+.ct-bg--sphere { --ct-bg-image: url('img/bg-sphere-desktop.webp'); }
+.ct-bg--graphite { --ct-bg-image: url('img/bg-graphite-desktop.webp'); }
+.ct-bg--studio { --ct-bg-image: url('img/bg-studio-desktop.webp'); }
+.ct-bg--neon { --ct-bg-image: url('img/bg-neon-desktop.webp'); }
+@media (max-width: 900px) {
+  .ct-bg, .ct-bg--sphere { --ct-bg-image: url('img/bg-sphere-mobile.webp'); }
+  .ct-bg--graphite { --ct-bg-image: url('img/bg-graphite-mobile.webp'); }
+  .ct-bg--studio { --ct-bg-image: url('img/bg-studio-mobile.webp'); }
+}
+/* zrno přes celou stránku; jemně se hýbe */
+.ct-grain {
+  position: fixed;
+  inset: -10%;
+  z-index: 30;
+  pointer-events: none;
+  opacity: 0.075;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1.4 -.2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation: ct-grain 1.1s steps(6) infinite;
+  will-change: transform;
+}
+@keyframes ct-grain {
+  0% { transform: translate(0, 0); }
+  20% { transform: translate(-6%, 4%); }
+  40% { transform: translate(5%, -7%); }
+  60% { transform: translate(-3%, 7%); }
+  80% { transform: translate(7%, 2%); }
+  100% { transform: translate(-2%, -4%); }
+}
+/* chromová koule (statický obrázek; živou verzi kreslí live.js do <canvas class="ct-ball__live">) */
+.ct-ball { position: relative; aspect-ratio: 1; pointer-events: none; }
+.ct-ball__img, .ct-ball__live { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.ct-ball__img { object-fit: contain; }
+.ct-ball.is-live .ct-ball__img { visibility: hidden; }
+
+/* ---------- SKLO: hlavní prvek značky ----------
+   <div class="ct-glass"><span class="ct-glass__fill" aria-hidden="true"></span> …obsah… </div>
+   Vrstvy: rozmazané pozadí, barevný chrom uvnitř (fill), duhová hrana (::before),
+   barevný vnitřní svit (box-shadow) a odlesk spodní hrany (::after). */
+.ct-glass {
+  --ct-fx: 30%;
+  --ct-fy: 40%;
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  border-radius: var(--ct-r);
+  background: linear-gradient(165deg, rgb(255 255 255 / 0.08), rgb(8 10 18 / 0.16) 45%, rgb(8 10 18 / 0.26));
+  -webkit-backdrop-filter: blur(18px) saturate(1.5) brightness(1.2);
+  backdrop-filter: blur(18px) saturate(1.5) brightness(1.2);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.45),
+    inset 0 18px 32px -22px rgb(110 160 255 / 0.45),
+    inset 0 -18px 34px -22px rgb(255 140 70 / 0.4),
+    inset 0 0 28px rgb(167 139 250 / 0.12),
+    0 30px 60px -24px rgb(0 0 0 / 0.7),
+    0 0 50px -18px rgb(124 92 255 / 0.35);
+}
+.ct-glass__fill {
+  position: absolute;
+  inset: -30% -6%;
+  z-index: -1;
+  pointer-events: none;
+  background-image: linear-gradient(180deg, rgb(8 10 18 / 0.05), rgb(8 10 18 / 0.5) 70%), var(--ct-glass-fill);
+  background-size: 100% 100%, 190% 190%;
+  background-position: 0 0, var(--ct-fx) var(--ct-fy);
+  opacity: 0.8;
+  will-change: transform;
+}
+.ct-glass::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  padding: 1.5px;
+  border-radius: inherit;
+  background: linear-gradient(125deg, rgb(255 255 255 / 0.9) 0%, rgb(120 170 255 / 0.85) 18%, rgb(150 100 255 / 0.55) 34%, rgb(255 255 255 / 0.06) 50%, rgb(255 150 80 / 0.7) 72%, rgb(255 90 140 / 0.6) 86%, rgb(255 255 255 / 0.7) 100%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+.ct-glass::after {
+  content: '';
+  position: absolute;
+  z-index: 2;
+  left: 12%;
+  right: 12%;
+  bottom: 0;
+  height: 2px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, transparent, rgb(120 170 255 / 0.9), #fff, rgb(255 150 80 / 0.9), transparent);
+  filter: blur(1.5px);
+  opacity: 0.75;
+  pointer-events: none;
+}
+/* aby každý blok ukazoval jiný kus chromu: --ct-fx / --ct-fy, nebo tyto pomocné třídy */
+.ct-glass--v1 { --ct-fx: 0%; --ct-fy: 20%; }
+.ct-glass--v2 { --ct-fx: 37%; --ct-fy: 61%; }
+.ct-glass--v3 { --ct-fx: 74%; --ct-fy: 22%; }
+.ct-glass--v4 { --ct-fx: 11%; --ct-fy: 83%; }
+.ct-glass--v5 { --ct-fx: 48%; --ct-fy: 44%; }
+.ct-glass--v6 { --ct-fx: 85%; --ct-fy: 5%; }
+/* velikosti */
+.ct-glass--sm { border-radius: var(--ct-r-sm); }
+.ct-glass--lg { border-radius: var(--ct-r-lg); }
+.ct-glass--pill { border-radius: 999px; }
+/* tišší sklo bez barevného chromu (např. pro pozadí grafit nebo dlouhé texty) */
+.ct-glass--plain .ct-glass__fill { display: none; }
+.ct-glass--plain { box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.35), inset 0 0 28px rgb(255 255 255 / 0.04), 0 30px 60px -24px rgb(0 0 0 / 0.7); }
+.ct-glass--plain::before {
+  background: linear-gradient(130deg, rgb(255 255 255 / 0.7), rgb(255 255 255 / 0.12) 30%, rgb(255 255 255 / 0.04) 55%, rgb(255 255 255 / 0.35) 85%, rgb(255 255 255 / 0.5));
+}
+/* vnitřní odsazení */
+.ct-pad { padding: clamp(28px, 3.4vw, 54px); }
+.ct-pad-sm { padding: clamp(20px, 2.4vw, 34px); }
+/* obrázek uvnitř skla (zaoblený, s rámečkem skla kolem) */
+.ct-glass__media { position: relative; display: block; overflow: clip; border-radius: calc(var(--ct-r) - 10px); background: #15161b; }
+.ct-glass__media img { display: block; width: 100%; height: 100%; object-fit: cover; }
+/* prázdné místo pro práci (obrázek doplní Matěj) */
+.ct-slot {
+  display: grid;
+  place-items: center;
+  min-height: 240px;
+  border: 1px dashed rgb(255 255 255 / 0.22);
+  border-radius: calc(var(--ct-r) - 10px);
+  color: var(--ct-muted);
+  font-size: var(--ct-t-label);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* ---------- typografie ---------- */
+.ct-label {
+  display: flex;
+  gap: 12px;
+  margin: 0 0 clamp(28px, 5vh, 56px);
+  font-size: var(--ct-t-label);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.ct-label span { color: var(--ct-muted); }
+.ct-h1 { margin: 0; font-size: var(--ct-t-hero); font-weight: 400; line-height: 0.95; letter-spacing: -0.05em; }
+.ct-h2 { margin: 0; max-width: 13ch; font-size: var(--ct-t-display); font-weight: 400; line-height: 0.95; letter-spacing: -0.045em; text-wrap: balance; }
+.ct-h3 { margin: 0; font-size: var(--ct-t-title); font-weight: 400; line-height: 1; letter-spacing: -0.045em; }
+/* tlumený druhý řádek nadpisu: <h2 class="ct-h2">První řádek <span>druhý řádek.</span></h2> */
+.ct-h1 span, .ct-h2 span, .ct-h3 span { display: block; color: var(--ct-muted); }
+.ct-h1 span { padding-left: 1.1em; }
+.ct-h2 .ct-end { text-align: right; }
+.ct-lead { margin: 0; font-size: var(--ct-t-lead); line-height: 1.38; letter-spacing: -0.015em; }
+.ct-text { margin: 0; max-width: 34em; font-size: var(--ct-t-body); line-height: 1.6; color: var(--ct-soft); }
+.ct-muted { color: var(--ct-muted); }
+.ct-holo-text { background: var(--ct-holo); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.ct-num { font-size: clamp(64px, 8vw, 136px); font-weight: 300; line-height: 0.9; letter-spacing: -0.06em; }
+.ct-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.ct-tags > * {
+  padding: 8px 14px;
+  border: 1px solid rgb(255 255 255 / 0.18);
+  border-radius: 999px;
+  background: rgb(255 255 255 / 0.05);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* ---------- tlačítka a odkazy ---------- */
+.ct-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  height: 54px;
+  padding: 0 26px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--ct-fg);
+  color: var(--ct-ink);
+  font: 500 16px / 1 var(--ct-font);
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: 0 0 0 1px rgb(255 255 255 / 0.6) inset, -14px 10px 34px -14px rgb(90 140 255 / 0.8), 14px 10px 34px -14px rgb(255 140 70 / 0.7);
+  transition: transform 0.6s var(--ct-ease);
+}
+.ct-btn:active { transform: scale(0.98); }
+.ct-btn--sm { height: 44px; padding: 0 20px; font-size: 15px; box-shadow: none; }
+.ct-btn--ghost {
+  background: rgb(255 255 255 / 0.05);
+  color: var(--ct-fg);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.2);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+/* malý uppercase odkaz (navigace, patička) */
+.ct-link {
+  padding: 6px 0;
+  border: 0;
+  background: none;
+  color: var(--ct-fg);
+  font: 500 var(--ct-t-label) / 1 var(--ct-font);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+}
+/* písmena při najetí rolují nahoru:
+   <span class="ct-roll"><span class="ct-sr">Text</span><span class="ct-roll__ch" style="--i:0" data-ch="T" aria-hidden="true">T</span>…</span>
+   (live.js to umí vyrobit sám z data-roll) */
+.ct-roll { display: inline-flex; overflow: clip; vertical-align: top; line-height: 1.2; }
+.ct-roll__ch { position: relative; display: inline-block; white-space: pre; transition: transform 0.6s var(--ct-ease); transition-delay: calc(var(--i, 0) * 22ms); }
+.ct-roll__ch::after { content: attr(data-ch); position: absolute; left: 0; top: 100%; }
+:is(a, button):hover .ct-roll__ch, :is(a, button):focus-visible .ct-roll__ch { transform: translateY(-100%); }
+.ct-sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+/* obří odkaz (e-mail v kontaktu) */
+.ct-mail {
+  position: relative;
+  display: inline-block;
+  color: var(--ct-fg);
+  text-decoration: none;
+  font-size: clamp(2.2rem, 6vw, 7rem);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.05em;
+}
+.ct-mail span { white-space: nowrap; }
+.ct-mail span + span { color: var(--ct-muted); transition: color 0.6s var(--ct-ease); }
+.ct-mail:hover span + span { color: var(--ct-fg); }
+.ct-mail::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -0.1em;
+  height: 2px;
+  background: linear-gradient(90deg, var(--ct-blue), var(--ct-violet) 40%, var(--ct-orange));
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.9s var(--ct-ease);
+}
+.ct-mail:hover::after { transform: scaleX(1); transform-origin: left; }
+@media (max-width: 700px) { .ct-mail { font-size: 10.4vw; } .ct-mail span { display: block; } }
+
+/* ---------- logo ----------
+   Textové: <span class="ct-logo">čtvrtečka<i class="ct-dot"></i></span>
+   nebo obrázek: logo/ctvrtecka-white.svg */
+.ct-logo {
+  display: inline-flex;
+  align-items: baseline;
+  white-space: nowrap;
+  font-family: var(--ct-font-logo);
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  line-height: 1;
+  color: var(--ct-fg);
+}
+.ct-dot {
+  position: relative;
+  display: inline-block;
+  width: 0.3em;
+  aspect-ratio: 1;
+  margin-left: 0.07em;
+  border-radius: 50%;
+  background: url('img/dot-chrome.webp') center / 112% no-repeat, radial-gradient(circle at 35% 30%, #fff, #c9ced6 35%, #5d626c 60%, #c9ced6 85%);
+  box-shadow: 0 0 0 1px rgb(255 255 255 / 0.12), 0 0 0.3em rgb(197 166 255 / 0.35);
+}
+.ct-logo--big .ct-dot { width: 0.4em; margin-left: 0.06em; }
+.ct-dot canvas { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 50%; }
+
+/* ---------- rám stránky (fixní lišta nahoře a dole) ---------- */
+.ct-top {
+  position: fixed;
+  z-index: 50;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  padding: 16px var(--ct-edge-frame);
+}
+.ct-top::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 -36px;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(rgb(10 11 14 / 0.72), rgb(10 11 14 / 0));
+}
+.ct-top .ct-logo { font-size: 26px; margin-right: auto; }
+.ct-top nav { display: flex; gap: 28px; }
+.ct-bottom {
+  position: fixed;
+  z-index: 50;
+  left: var(--ct-edge-frame);
+  right: var(--ct-edge-frame);
+  bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  pointer-events: none;
+  font-size: var(--ct-t-label);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.ct-bottom b { margin-right: 10px; font-weight: 500; color: var(--ct-muted); }
+.ct-cue { position: absolute; left: 50%; bottom: -4px; width: 1px; height: 40px; background: linear-gradient(var(--ct-fg), rgb(250 250 250 / 0)); animation: ct-cue 2.4s var(--ct-ease) infinite; }
+@keyframes ct-cue {
+  0% { transform: scaleY(0); transform-origin: top; }
+  45% { transform: scaleY(1); transform-origin: top; }
+  55% { transform: scaleY(1); transform-origin: bottom; }
+  100% { transform: scaleY(0); transform-origin: bottom; }
+}
+@media (max-width: 900px) {
+  .ct-top { gap: 12px; padding-top: 12px; }
+  .ct-top .ct-logo { font-size: 23px; }
+  .ct-top nav { display: none; }
+  .ct-bottom { display: none; }
+}
+
+/* ---------- velké počítadlo 01/03 ---------- */
+.ct-count { display: flex; flex-direction: column; gap: 18px; }
+.ct-count__num { height: 1em; overflow: clip; font-size: clamp(96px, 13vw, 220px); font-weight: 300; line-height: 1; letter-spacing: -0.07em; }
+.ct-count__track { display: flex; flex-direction: column; transform: translateY(calc(var(--ct-active, 0) * -1em)); transition: transform 1.1s var(--ct-ease); }
+.ct-count__track > * { height: 1em; }
+.ct-count__total { font-size: var(--ct-t-label); font-weight: 500; letter-spacing: 0.08em; color: var(--ct-muted); }
+.ct-ticks { display: flex; gap: 6px; }
+.ct-ticks > * { width: 30px; height: 2px; background: var(--ct-rule); transition: background-color 0.6s; }
+.ct-ticks > .is-on { background: var(--ct-fg); }
+
+/* zvýraznění aktivního bloku v seznamu (třídu is-active přepíná web) */
+.ct-dim { opacity: 0.4; transform: scale(0.97); transition: opacity 0.9s var(--ct-ease), transform 1.1s var(--ct-ease); }
+.ct-dim.is-active { opacity: 1; transform: none; }
+
+/* ---------- karty, které se při scrollu skládají na sebe ---------- */
+.ct-stack { margin: 0; padding: 0; list-style: none; }
+.ct-stack > * {
+  --ct-top: 13vh;
+  position: sticky;
+  top: calc(var(--ct-top) + var(--k, 0) * 16px);
+  margin-bottom: 30vh;
+}
+.ct-stack > *:last-child { margin-bottom: 0; }
+.ct-stack .ct-glass { box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.45), inset 0 18px 32px -22px rgb(110 160 255 / 0.45), inset 0 -18px 34px -22px rgb(255 140 70 / 0.4), 0 -40px 90px -20px rgb(0 0 0 / 0.75), 0 0 50px -18px rgb(124 92 255 / 0.35); }
+@media (max-width: 900px) { .ct-stack > * { --ct-top: 76px; margin-bottom: 38svh; } }
+
+/* ---------- objevení při vjetí do obrazovky (třídu is-in přidá live.js nebo web; bez JS je vše vidět) ---------- */
+.ct-js [data-ct-reveal] { opacity: 0; transform: translateY(40px); transition: opacity 1s var(--ct-ease), transform 1.3s var(--ct-ease); }
+.ct-js [data-ct-reveal].is-in { opacity: 1; transform: none; }
+
+/* ---------- omezený pohyb ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .ct-grain, .ct-cue { animation: none; }
+  .ct-js [data-ct-reveal], .ct-dim { opacity: 1; transform: none; transition: none; }
+  .ct-roll__ch, .ct-count__track { transition: none; }
+}
