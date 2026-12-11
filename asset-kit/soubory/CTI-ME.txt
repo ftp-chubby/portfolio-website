@@ -1,0 +1,110 @@
+čtvrtečka. — ASSET KIT
+=====================
+
+Všechny grafické prvky webu ctvrtecka.com ve vysokém rozlišení: pozadí, sklo, tlačítka,
+bloky, efekty, logo, písma, barvy a ikony. Prvky jsou vykreslené přímo z CSS webu,
+takže vypadají stejně jako na webu. Tlačítka, sklo a bloky jsou 4× větší než na webu,
+efekty a šablony 2×. Vše kromě pozadí a šablon má průhledné pozadí (PNG).
+
+Přehled všech souborů s náhledy je na https://ctvrtecka.com/asset-kit.html
+
+
+01 Pozadí
+---------
+Čtyři pozadí značky: sféra (výchozí na webu), grafit, studio, neon (jen pro akce).
+  - *-original-desktop / -mobil  … zdrojová pozadí v plné velikosti (PNG)
+  - *-desktop-2x                 … zvětšené 2× (pozadí je rozostřené, nic neztrácí)
+  - formáty/                     … připravené výřezy: 4K, Full HD, čtverec, Instagram 4:5,
+                                   story 9:16, Facebook, leaderboard, A4 na výšku i na šířku
+                                   (na výšku se bere mobilní verze pozadí)
+  - jednobarevné/                … čisté tmavé plochy značky
+
+02 Chromové tvary
+-----------------
+Blesk, křížek, květ, kurzor, chromová koule a tečka z loga (průhledné PNG v nejvyšším
+rozlišení, které existuje). rozmazané/ = stejné tvary s rozostřením 6, 18 a 40 px,
+jako je web používá v pozadí. textury/ = chromová textura, kterou je vyplněné barevné sklo.
+
+03 Logo
+-------
+svg/ = vektorové logo (bílé a černé), png/ = logo 4000 px, logo s chromovou tečkou
+(jako na webu) a samotná tečka.
+
+04 Tlačítka
+-----------
+Každý styl má složky prázdné / s textem / s ikonou ve velikostech S, M, L, XL
+(výška 44, 54, 72, 96 px na webu = 176–384 px v souboru). Prázdná tlačítka jsou krátká,
+dlouhá a kulatá, text si do nich dopíšete sami (písmo Montserrat, viz 11 Písma).
+  bila             bílé tlačítko s modro-oranžovou září (hlavní tlačítko značky)
+  bila-plocha      bílé tlačítko z úvodu webu (Stáhnout CV)
+  bila-bez-stinu   čisté bílé
+  obrys            průhledné se světlým obrysem (Napište mi)
+  tmava            tmavé plné
+  sklo-barevne     skleněná pilulka s chromem uvnitř
+  sklo-ciste       tišší sklo bez barev
+  zare-*           černé tlačítko se svítící hranou (tlačítko Portfolio vpravo nahoře);
+                   záře nahoře / vlevo / dole / vpravo / plná, i v modré a oranžové
+  fialova, oranzova (Splash), cervena (Herní doplňky), claude, holo
+  štítky/          štítky a čipy (prázdné i s textem)
+
+05 Sklo
+-------
+Průhledné skleněné bloky v poměrech 1:1, 4:5, 16:9, 9:16, 3:1 a 2:1.
+  barevné sklo/    6 variant (v1–v6), každá ukazuje jiný kus chromu
+  čisté sklo/      sklo bez barevné výplně
+  rámeček na obrázek/  sklo s místem na fotku; „-pruhledny-stred" má střed vyříznutý,
+                   takže fotku stačí dát pod něj
+  zaoblení/        stejný blok se třemi poloměry rohů (22, 32, 38 px)
+TIP: Na webu sklo navíc rozmazává to, co je za ním. V Photoshopu dejte pod skleněný blok
+kopii pozadí s rozostřením (Gaussian Blur ~ 40–70 px v plném rozlišení), ve Figmě
+použijte efekt Background blur. Hotový vzhled je vidět ve složce 07.
+
+06 Bloky
+--------
+Plné (neprůhledné) karty a panely webu v poměrech jako u skla:
+karta, prechod, panel, claude, setos, dft, splash, misto (čárkovaný rámeček pro
+budoucí obsah), misto-plne.
+
+07 Sklo na pozadí
+-----------------
+Plné sklo z navigace (lom světla, reliéf hran) potřebuje podklad, proto je vykreslené
+rovnou na každém ze čtyř pozadí. Velký list 3840×2160 + výřezy pilulek.
+
+08 Šablony bannerů
+------------------
+Prázdné šablony pro každé pozadí ve formátech 1080×1080, 1080×1350, 1080×1920,
+1920×1080 a 1200×628 (soubory jsou 2× větší): pozadí, logo, skleněný blok, tlačítko a zrno.
+
+09 Videa
+--------
+Skleněné video z webu (ostré i rozmazané) s náhledovým obrázkem.
+
+10 Efekty
+---------
+záře/          barevné rozmazané kruhy (přes Screen nebo Normal s nižším krytím)
+zrnitost/      zrno z webu; na webu je použité s krytím 7,5 %
+přechody/      holo přechod, přechod nadpisů, DFT přechod, ztmavení dolů, viněta,
+               holo text
+duhová hrana/  jen duhový rámeček skla (pro vlastní tvary)
+vnitřní svit/  jen barevný vnitřní svit skla
+spodni-odlesk-hrany.png  světelná linka na spodní hraně skla
+
+11 Písma
+--------
+Montserrat (texty a nadpisy), Onest (logo, váha 800), Pixelify Sans (pixelové detaily).
+Proměnná písma TTF, všechny váhy v jednom souboru. Licence OFL: volně použitelné
+i komerčně, licence je přiložená.
+
+12 Ikony
+--------
+SVG ikony ve stylu webu (tah 1,8 px, zaoblené konce), bílé, černé a fialové.
+
+13 Barvy
+--------
+barvy.txt (HEX + RGB + k čemu slouží), barvy.css, vzornik-barev.png
+a barvy-ctvrtecka.ase pro Photoshop, Illustrator a InDesign (Vzorník → Načíst vzorník).
+
+Poznámky
+--------
+- Chromové tvary jsou v nejvyšším rozlišení, které existuje (cca 1000 px). Pokud je
+  budete potřebovat na velký formát, je potřeba je přegenerovat nebo zvětšit AI upscalerem.

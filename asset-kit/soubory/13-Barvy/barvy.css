@@ -1,0 +1,24 @@
+:root {
+  --zaklad-pozadi: #0c0d11;
+  --hluboka-tma: #08090c;
+  --karta: #0a0b0e;
+  --karta-2: #141519;
+  --linka: #2b2b2f;
+  --text: #fafafa;
+  --inkoust: #111214;
+  --modra: #a9cbff;
+  --fialova-akcent: #c5a6ff;
+  --oranzova: #ffb48a;
+  --kremova: #fff2e6;
+  --zare-modra: #5a8cff;
+  --zare-oranzova: #ff8c46;
+  --splash-oranzova: #f18b29;
+  --dft-cervena: #e3262f;
+  --dft-ruzova: #ffc2c5;
+  --setos-navy: #233053;
+  --setos-dlazdice: #39456b;
+  --setos-zelena: #08dc3c;
+  --claude-oranzova: #d97757;
+  --claude-svetla: #ffd9c7;
+  --holo: linear-gradient(95deg, #a9cbff 0%, #c5a6ff 38%, #ffb48a 72%, #fff2e6 100%);
+}

@@ -1,0 +1,29 @@
+Základ – pozadí        #0c0d11   RGB  12  13  17   hlavní tmavé pozadí webu
+Hluboká tma            #08090c   RGB   8   9  12   nejtmavší plochy
+Karta                  #0a0b0e   RGB  10  11  14   karty prací
+Karta 2                #141519   RGB  20  21  25   tmavá tlačítka, panely
+Linka                  #2b2b2f   RGB  43  43  47   oddělovací čáry, rámečky
+Text                   #fafafa   RGB 250 250 250   hlavní text a bílá tlačítka
+Inkoust                #111214   RGB  17  18  20   text na bílém tlačítku
+Modrá                  #a9cbff   RGB 169 203 255   holo přechod 1
+Fialová (akcent)       #c5a6ff   RGB 197 166 255   hlavní akcent webu
+Oranžová               #ffb48a   RGB 255 180 138   holo přechod 3
+Krémová                #fff2e6   RGB 255 242 230   holo přechod 4
+Záře modrá             #5a8cff   RGB  90 140 255   stín bílého tlačítka vlevo
+Záře oranžová          #ff8c46   RGB 255 140  70   stín bílého tlačítka vpravo
+Splash oranžová        #f18b29   RGB 241 139  41   akcent projektu Splash
+DFT červená            #e3262f   RGB 227  38  47   akcent projektu Herní doplňky
+DFT růžová             #ffc2c5   RGB 255 194 197   přechod DFT nadpisu
+Setos navy             #233053   RGB  35  48  83   akcent projektu Setos
+Setos dlaždice         #39456b   RGB  57  69 107   Setos plochy
+Setos zelená           #08dc3c   RGB   8 220  60   Setos detail
+Claude oranžová        #d97757   RGB 217 119  87   blok o práci s Claude
+Claude světlá          #ffd9c7   RGB 255 217 199   text štítků Claude
+
+Průhlednosti:
+  tlumený text   rgb(250 250 250 / 55 %)
+  jemný text     rgb(250 250 250 / 80 %)
+  linka          rgb(250 250 250 / 12 %)
+  obrys tlačítka rgb(255 255 255 / 22 %)
+
+Holo přechod (95°): #a9cbff 0 % → #c5a6ff 38 % → #ffb48a 72 % → #fff2e6 100 %
